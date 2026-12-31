@@ -1,0 +1,15 @@
+[project]
+name = "face-mask-detection"
+version = "0.1.0"
+requires-python = ">=3.13"
+dependencies = [
+    "jupyterlab>=4.7.0",
+    "matplotlib>=3.11.2",
+    "pandas>=3.1.2",
+    "pandas-stubs~=3.1.2",
+    "scikit-learn>=1.10.0",
+    "keras",
+    "tensorflow",
+    "tensorflow[and-cuda]>=2.22.1",
+    "numpy<2.6",
+]
